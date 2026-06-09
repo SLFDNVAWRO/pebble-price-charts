@@ -1,0 +1,44 @@
+{
+  "name": "price-charts",
+  "author": "Henry",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {
+    "pebble-clay": "^1.0.4"
+  },
+  "pebble": {
+    "displayName": "Price Charts",
+    "uuid": "7b9c1a2e-4f3d-4c8a-9e1b-2d6f5a8c3b40",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["emery", "basalt", "chalk", "diorite", "aplite"],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "SYMBOL",
+      "INTERVAL_INDEX",
+      "OHLC",
+      "COUNT",
+      "LAST_PRICE",
+      "CHANGE_PCT",
+      "HI_LABEL",
+      "LO_LABEL",
+      "STATUS",
+      "REQUEST",
+      "WATCHLIST"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        }
+      ]
+    },
+    "capabilities": ["configurable"]
+  }
+}
